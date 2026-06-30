@@ -29,7 +29,7 @@ sn2-mod-template/
 
 ## Start a new mod from this template
 
-On GitHub: **Use this template** (or `gh repo create my-mod --template SurasitLao/sn2-mod-template --public`).
+On GitHub: **Use this template** (or `gh repo create my-mod --template inviter-causes/sn2-mod-template --public`).
 
 Then:
 1. Rename the `ExampleMod/` folder to your mod name.
